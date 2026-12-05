@@ -1,0 +1,12 @@
+# Local builds
+/a.out
+/test
+/build/
+*.o
+*.dSYM/
+
+# Render output
+/image.ppm
+
+# macOS metadata
+.DS_Store
